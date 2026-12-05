@@ -1,0 +1,11 @@
+A = float(input("Введите вещественное число A: "))
+N = int(input("Введите целое число N (>0): "))
+
+total = 1
+current_power = 1
+
+for _ in range(N):
+    current_power *= A
+    total += current_power
+
+print("Сумма:", total)
